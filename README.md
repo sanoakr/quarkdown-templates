@@ -1,55 +1,42 @@
 # Quarkdown Templates
 
-このリポジトリは、[Quarkdown](https://github.com/iamgio/quarkdown) のテンプレート集です。
+[日本語](./README.ja.md) | English
 
-## 含まれるテンプレート
+[Quarkdown](https://github.com/iamgio/quarkdown) document templates for Ryukoku University students.
 
-### 卒業論文テンプレート (`grad_template.qd`)
+## Templates
 
-龍谷大学先端理工学部数理・情報科学課程向けの卒業論文テンプレートです。
+### Graduation Thesis (`grad_template.qd`)
 
-**特徴:**
+A thesis template for the Department of Mathematical Sciences and Informatics,
+Faculty of Advanced Science and Technology, Ryukoku University.
 
-- A4サイズ、余白1.5cm
-- 日本語対応
-- セクション番号の自動採番（第1章、第2.1節など）
-- 表、図、数式、引用の自動番号付け
-- タイトルページ機能付き
-
-**使用方法:**
+- A4 size, 1.5 cm margins, Japanese support
+- Auto-numbered sections (Chapter 1, Section 2.1, etc.)
+- Auto-numbered tables, figures, equations, and citations
+- Title page support
 
 ```bash
+# Compile
 quarkdown c grad_template.qd
-```
 
-ライブプレビューを有効にする場合:
-
-```bash
+# Compile with live preview
 quarkdown c grad_template.qd -p -w
 ```
 
-## TODO
-- ページ単位でのページ番号表示・非表示・番号指定
-- ~~謝辞・参考文献・付録の目次への反映~~ PR
-- Mermaid 図の相互リファレンス
-- 日本語の参考文献を追加
+## Requirements
 
+- [Quarkdown](https://github.com/iamgio/quarkdown)
 
-## 必要な環境
+## File Structure
 
-- [Quarkdown](https://github.com/iamgio/quarkdown) がインストールされていること
-
-## ディレクトリ構成
-
-```text
+```
 .
-├── grad_template.qd          # 卒業論文テンプレート
-├── references.bib            # 参考文献ファイル
-├── image/                    # 画像ファイル用ディレクトリ
-└── output/                   # 出力先ディレクトリ
+├── grad_template.qd    # Thesis template
+├── references.bib      # Bibliography
+└── image/              # Image directory
 ```
 
-## 参考リンク
+## License
 
-- [Quarkdown 公式リポジトリ](https://github.com/iamgio/quarkdown)
-- [Quarkdown 公式Wiki](https://github.com/iamgio/quarkdown/wiki)
+MIT
